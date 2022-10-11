@@ -1,0 +1,1 @@
+Členovia tímu: Norbert Hašan, Július Hamborský, Benjamín Dubovecký, Steven Gavlák
