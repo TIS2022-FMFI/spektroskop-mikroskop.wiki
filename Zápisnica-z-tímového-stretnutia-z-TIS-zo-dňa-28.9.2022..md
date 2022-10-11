@@ -17,6 +17,6 @@ Tím si dohodol termíny vyhovujúce všetkým členom tímu na stretnutie so za
 **Bod 3:** Riešenie 1. cvičenia (Git and Github)
 Tím spoločne podľa zadania vypracoval cvičenie.
 
-Prítomní členovia tímu: Norbert Hašan, Július Hamborský, Benjamín Dubovecký, Steven Gavlák
+**Prítomní členovia tímu:** Norbert Hašan, Július Hamborský, Benjamín Dubovecký, Steven Gavlák
 
-Zápisnícu zapísal: Steven Gavlák
+**Zápisnícu zapísal:** Steven Gavlák
