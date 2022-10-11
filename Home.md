@@ -1,3 +1,2 @@
-Welcome to the spektroskop-mikroskop wiki!
+Vitajte na wiki k projektu spektroskop-mikroskop!
 
-Team consists of members: Norbert Hašan, Július Hamborský, Benjamín Dubovecký, Steven Gavlák
