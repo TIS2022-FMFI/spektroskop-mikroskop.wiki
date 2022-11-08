@@ -11,4 +11,5 @@ Prítomní členovia tímu: Norbert Hašan, Július Hamborský, Steven Gavlák, 
 Členovia tímu postupne prechádzali pripomienky ku katalogu požiadaviek a opravili chyby/nejasnosti pri ktorých nebola konzultácia s dodávateľom potrebná. 
 
 **2. Rozdelenie si roboty pri návrhu**
+
 Členovia tímu sa dohodli na rozdelení práce pri návrhu. Bude sa potom musieť dohodnúť stretnutie s dodávateľom ohľadom návrhu používateľského rozhrania.
