@@ -10,4 +10,5 @@ Prítomní členovia tímu: Norbert Hašan, Július Hamborský, Steven Gavlák
 
 ## 2. Rozdelenie si testovacích scenárov 
   Členovia tímu sa dohodli kto vypracuje akú časť testovacích scenárov
-Zápisnícu zapísal: NH
+
+_Zápisnícu zapísal: NH_
