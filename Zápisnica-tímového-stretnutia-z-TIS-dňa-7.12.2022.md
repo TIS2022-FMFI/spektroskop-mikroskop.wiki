@@ -5,7 +5,7 @@
 2. Prerozdelenie si vypracovanie návrhu
 
 
-**Bod 1 Update a diskusia k implementácií **
+**Bod 1 Update a diskusia k implementácií**
 
 Členovia tímu informovali o progrese pri implementácií a diskutovali o prípadných nejastonstiach
 
